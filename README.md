@@ -1,4 +1,4 @@
-# Projeto Magi
+# Projeto Magi 0.1
 
 Tema para **SDDM com Qt 6**, inspirado nos terminais MAGI / SEELE de Evangelion. Fundo preto, vermelho de alerta, amarelo de terminal e elementos desenhados diretamente em QML.
 
